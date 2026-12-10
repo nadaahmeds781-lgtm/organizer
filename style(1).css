@@ -7,7 +7,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f5f6fa;
+    background-color: #715998;
     color: #333;
     line-height: 1.6;
 }
@@ -23,18 +23,18 @@ header {
 }
 
 nav a {
-    color: white;
+    color: rgb(126, 118, 118);
     text-decoration: none;
     margin-left: 20px;
 }
 
 nav a:hover {
-    color: #b8cafa;
+    color: #5777cf;
 }
 
 /* Welcome Section */
 .hero {
-    background-color: #dce5f7;
+    background-color: #eedcf7;
     text-align: center;
     padding: 80px 20px;
 }
@@ -81,7 +81,7 @@ nav a:hover {
 }
 
 .card {
-    background-color: white;
+    background-color: rgb(207, 215, 221);
     padding: 25px;
     border-radius: 12px;
     box-shadow: 0 3px 10px #00000010;
