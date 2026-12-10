@@ -1,0 +1,169 @@
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation */
+header {
+    background-color: #26365c;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #b8cafa;
+}
+
+/* Welcome Section */
+.hero {
+    background-color: #dce5f7;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #26365c;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #26365c;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    background-color: #405887;
+}
+
+/* Study Tips */
+.tips {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.tips h2,
+.schedule h2 {
+    color: #26365c;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+.card h3 {
+    color: #405887;
+    margin-bottom: 10px;
+}
+
+/* Weekly Schedule */
+.schedule {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #26365c;
+    color: white;
+}
+
+tr:hover {
+    background-color: #eaf0fa;
+}
+
+/* Motivation Section */
+.motivation {
+    background-color: #dce5f7;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.motivation h2 {
+    color: #26365c;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #26365c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Screen */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+    }
+}
